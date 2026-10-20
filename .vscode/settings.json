@@ -1,0 +1,5 @@
+{
+  "mssql.intelliSense.enableErrorChecking": false,
+  "files.associations": { "**/supabase/**/*.sql": "sql" },
+  "deno.enablePaths": ["supabase/functions"]
+}

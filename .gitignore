@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.local
+supabase/.env
+!supabase/.env.example
+
+# Supabase local
+supabase/.branches
+supabase/.temp
+supabase/tests/node_modules
+supabase/tests/package-lock.json
+
+# Backups (encrypted dumps should live outside the repo)
+backups/
+
+# OS / editors
+.DS_Store
+Thumbs.db

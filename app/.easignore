@@ -1,0 +1,26 @@
+# Files EAS Build must never upload (this file replaces .gitignore for EAS).
+# Secrets: only EXPO_PUBLIC_* values are needed, and they are set in eas.json.
+.env
+.env.*
+!.env.example
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Dependencies and build output (EAS installs and builds its own)
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+.kotlin/
+.metro-health-check*
+
+# Local tooling
+.git/
+.claude/
+npm-debug.*
+.DS_Store
